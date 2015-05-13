@@ -52,3 +52,35 @@ int main(int argc, char **argv)
 ```
 
 [A useful approach I've been using for quite some time. (excuse my javascript)](https://www.npmjs.com/package/commander)
+
+Proposal from Diego Perini (see my pull request for implementation):
+```C++
+#include "confoost.hpp" 
+
+// These can be moved to hpp as defaults
+using schema = confoost_config<confoost_node>;
+using configuration = confoost<schema>;
+
+int main(int argc, char** argv) {
+    auto config = configuration();
+
+    // Our parsers are added but not executed
+    auto xml_source = config.add_parser( xml_parser<schema>("config.xml") );
+    auto json_source = config.add_parser( json_parser<schema>("config.json") );
+    auto cli_source = config.add_parser( cli_parser<schema>(argc, argv) ) ;
+
+    // When we retrieve a value, all parsers with invalid cache lazily loads
+    auto a_value = config.retrieve<int>("some/path/to/some/int");
+
+    // Accessing the value reads from cache
+    a_value = config.retrieve<int>("some/path/to/some/int");
+
+    // We can invalidate our cache anywhere
+    xml_source().invalidate();
+
+    // Invalidated sources are reparsed
+    a_value = config.retrieve<int>("some/path/to/some/int");
+
+    return 0;
+}
+```
