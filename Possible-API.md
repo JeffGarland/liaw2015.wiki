@@ -50,3 +50,5 @@ int main(int argc, char **argv)
   // ... now final_data can be used. 
 }
 ```
+
+[A useful approach I've been using for quite some time. (excuse my javascript)](https://www.npmjs.com/package/commander)
