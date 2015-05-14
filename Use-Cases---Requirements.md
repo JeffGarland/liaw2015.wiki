@@ -1,5 +1,6 @@
 
 Basic parameters with simple option type
+
    options myoptions;
 
    option server {"server", "server host and port info", "server1:9097", 1, "s|server", "string"};
