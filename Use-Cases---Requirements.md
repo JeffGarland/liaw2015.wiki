@@ -26,6 +26,7 @@ Basic parameters with simple option type
 
     myoptions.readCommandLine(argc, argv);
     myoptions.readConfigFile("path/to/file.ini");
+    myoptions.process();
     myoptions.validate(vector<string> errors);
     ftype ft = myoptions.get<ftype>("filetype");
     ptime st = myoptions.get<ptime>("start"));
