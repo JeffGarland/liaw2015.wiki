@@ -1,10 +1,9 @@
 
 Basic parameters with simple option type
-
+```
    options myoptions;
 
-   option server {"server", "server host and port info", "server1:9097", 1, "s|server", "string"};
-   option_file subconfig("subconfig", "an optional cfg file to open ",
+   option server {"server", "server host and port info", "server1:9097", 1, "s|server", "string"};option_file subconfig("subconfig", "an optional cfg file to open ",
    			              "/usr/foo.cfg",  //default for file
    				      NO_CHECK));
 
@@ -19,3 +18,4 @@ Basic parameters with simple option type
    enum ftype { XML, JSON, YAML };
    option_enum<ftype> file_types { "filetype", "The types of files allowed", "XML", validTypes };
 
+```
