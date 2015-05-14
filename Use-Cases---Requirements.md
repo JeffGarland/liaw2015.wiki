@@ -15,7 +15,8 @@ Basic parameters with simple option type
 
    int device_count = // read from elsewhere
    for (int i; i < device_count, i++)
-      myoptions.add(option_range("device" + to_string(i) + "foo", "foo options for a device", 25, 2, 30));
+      myoptions.add(option_range("device" + to_string(i) + "foo", 
+                                 "foo options for a device", 25, 2, 30));
 
    const string validTypes[3] = 
     { "xml", "json", "yaml" };
