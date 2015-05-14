@@ -21,7 +21,8 @@ Basic parameters with simple option type
    const string validTypes[3] = 
     { "xml", "json", "yaml" };
    enum ftype { XML, JSON, YAML };
-   option_enum<ftype> file_types { "filetype", "The types of files allowed", "XML", validTypes };
+   option_enum<ftype> file_types { "filetype", 
+                                   "The types of files allowed", "XML", validTypes };
 
     myoptions.readCommandLine(argc, argv);
     myoptions.readConfigFile("path/to/file.ini");
