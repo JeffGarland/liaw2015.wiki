@@ -14,6 +14,6 @@
 
 ##Rejected Requirements
 * Conflict resolution between options (out of library scope
-* Static type checking (too difficult, usability issues, collides with dynamic changes)
+* Static type checking (too difficult, usability issues, collides with dynamic changes, also Michal's library https://github.com/griwes/ReaverLib already provides this)
 * Lazy data fetching from data source (conflict with "error checking as early as possible" requirement)
 * Non-string keys (reserved for 2.0)
