@@ -1,0 +1,19 @@
+## Accepted Requirements
+* Colocate option specification: names and aliases, doc string, type default values, size of array (repetition count)
+* Error checking as early as possible
+* Merging multiple configurations with conflict handling per option
+* Positional arguments
+* Arguments with multiple parameters, e.g. arrays on the command line
+* Explicit refresh of data source
+* User defined types, e.g. The Garland Date Time
+* Dynamic run-time schema-grammar-blueprint configuration
+* Custom data sources
+* At least one command-line data source built in to library
+* Data sources return tree-like data
+* API will permit substitution rules
+
+##Rejected Requirements
+* Conflict resolution between options (out of library scope
+* Static type checking (too difficult, usability issues, collides with dynamic changes)
+* Lazy data fetching from data source (conflict with "error checking as early as possible" requirement)
+* Non-string keys (reserved for 2.0)
