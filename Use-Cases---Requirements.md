@@ -31,3 +31,11 @@ Basic parameters with simple option type
     ftype ft = myoptions.get<ftype>("filetype");
     ptime st = myoptions.get<ptime>("start"));
 ```
+
+``` 
+     //load library 
+     void load() {
+        //this is like Meyers singleton....loaded once at known entry point...
+        static config = loadMyLibConfig();
+     }
+```
