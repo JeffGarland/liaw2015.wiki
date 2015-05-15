@@ -6,7 +6,7 @@
 * Arguments with multiple parameters, e.g. arrays on the command line
 * Explicit refresh of data source
 * User defined types, e.g. The Garland Date Time
-* Dynamic/run-time configuration of options in the schema-grammar-blueprint. Compile time addition of new types.
+* Dynamic/run-time configuration of options in the ParameterSpec. Compile time addition of new types.
 * Custom data sources
 * At least one command-line data source built in to library
 * Data sources return tree-like data
